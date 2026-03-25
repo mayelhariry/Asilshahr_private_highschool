@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>📚 لیسه عالی خصوصی اصیل شهر</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: white;
+            color: black;
+            padding: 50px;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            margin-bottom: 20px;
+        }
+        .header img {
+            max-width: 120px;
+            margin-right: 20px; /* فاصله بین لوگو و متن */
+        }
+        .school-names {
+            text-align: left;
+        }
+        .school-names h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        .school-names h2 {
+            margin: 2px 0 0 0;
+            font-size: 18px;
+            font-weight: normal;
+            color: gray;
+        }
+        .numbers {
+            display: flex;
+            gap: 30px; /* فاصله بین شماره تلفن و واتساپ */
+            justify-content: flex-start;
+            margin: 10px 0;
+        }
+        .contact {
+            margin-top: 15px;
+        }
+        .contact div {
+            display: flex;
+            align-items: center;
+            gap: 8px; /* فاصله بین آیکون و متن */
+            margin-bottom: 5px;
+        }
+        .info {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+        .qr-container {
+            margin-top: 30px;
+            text-align: center;
+        }
+        svg.facebook-icon {
+            width: 20px;
+            height: 20px;
+            fill: #1877f2;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- هدر با لوگو و نام مدرسه -->
+    <div class="header">
+        <img src="logo.png" alt="لوگوی مدرسه">
+        <div class="school-names">
+            <h1>📚 لیسه عالی خصوصی اصیل شهر</h1>
+            <h2>Asil Shahr Private High School</h2>
+        </div>
+    </div>
+
+    <!-- شماره‌ها -->
+    <div class="numbers">
+        <div>📞 0782102945</div>
+        <div>📱 0765262093</div>
+    </div>
+
+    <!-- فیسبوک و ایمیل -->
+    <div class="contact">
+        <div>
+            <!-- آیکون فیسبوک SVG -->
+            <svg class="facebook-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M22.675 0h-21.35C.595 0 0 .592 0 1.324v21.352C0 23.408.595 24 1.325 24h11.495v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.794.715-1.794 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.324-.592 1.324-1.324V1.324C24 .592 23.406 0 22.675 0z"/>
+            </svg>
+            لیسه خصوصی اصیل شهر
+        </div>
+        <div>✉️ asilshahr.school@gmail.com</div>
+    </div>
+
+    <!-- آدرس -->
+    <div class="info">📍 ناحیه پانزدهم، گذر 20، سرک چهل متره تانک تیل قسیم، شهرک ملی</div>
+
+    <!-- QR code -->
+    <div class="qr-container" id="qrcode"></div>
+
+    <!-- کتابخانه QR Code JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script>
+        new QRCode(document.getElementById("qrcode"), {
+            text: window.location.href,
+            width: 200,
+            height: 200
+        });
+    </script>
+
+</body>
+</html>
